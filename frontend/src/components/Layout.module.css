@@ -1,0 +1,157 @@
+.contenedor {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--color-fondo);
+}
+
+.barraLateral {
+  display: flex;
+  width: 15rem;
+  flex-shrink: 0;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1.5rem 1rem;
+  background: linear-gradient(180deg, #7a1a12 0%, #4b0f0a 100%);
+  color: #fff;
+}
+
+.marca {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0.75rem;
+}
+
+.marcaNombre {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.marcaDetalle {
+  font-size: 0.8rem;
+  color: rgb(255 255 255 / 70%);
+}
+
+.navegacion {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.enlace {
+  padding: 0.65rem 0.75rem;
+  border-radius: 0.5rem;
+  color: rgb(255 255 255 / 82%);
+  text-decoration: none;
+  transition:
+    background-color 120ms ease,
+    color 120ms ease;
+}
+
+.enlace:hover {
+  background-color: rgb(255 255 255 / 10%);
+  color: #fff;
+}
+
+.enlaceActivo {
+  background-color: rgb(255 255 255 / 18%);
+  color: #fff;
+  font-weight: 600;
+}
+
+.contenido {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+}
+
+.encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.75rem;
+  border-bottom: 1px solid var(--color-borde);
+  background-color: var(--color-superficie);
+}
+
+.sesion {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--color-texto-suave);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.usuario {
+  margin: 0;
+  font-weight: 600;
+}
+
+.acciones {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.rol {
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background-color: #f3e8e7;
+  color: var(--color-primario-oscuro);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.botonSalir {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.4rem;
+  background-color: transparent;
+  color: var(--color-texto);
+  cursor: pointer;
+}
+
+.botonSalir:hover {
+  border-color: var(--color-primario);
+  color: var(--color-primario);
+}
+
+.principal {
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 2rem 1.75rem;
+}
+
+@media (max-width: 800px) {
+  .contenedor {
+    flex-direction: column;
+  }
+
+  .barraLateral {
+    width: 100%;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .navegacion {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 0.25rem;
+  }
+
+  .enlace {
+    white-space: nowrap;
+  }
+
+  .encabezado {
+    flex-wrap: wrap;
+    padding: 1rem;
+  }
+
+  .principal {
+    padding: 1.25rem 1rem;
+  }
+}

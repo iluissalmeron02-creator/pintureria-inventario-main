@@ -1,0 +1,23 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+  <h1>Anular ventas</h1>
+  <p>Se anularán las siguientes ventas. Indica el motivo de la anulación:</p>
+  <ul>
+    {% for venta in ventas %}
+      <li>Venta {{ venta.numero }} — {{ venta.total_usd }} USD</li>
+    {% empty %}
+      <li>No se encontraron ventas seleccionadas.</li>
+    {% endfor %}
+  </ul>
+  <form method="post">
+    {% csrf_token %}
+    <input type="hidden" name="ids" value="{{ ids }}">
+    <p>
+      <label for="motivo">Motivo:</label>
+      <input type="text" id="motivo" name="motivo" required maxlength="500" size="60">
+    </p>
+    <input type="submit" value="Anular ventas">
+    <a href="{% url 'admin:ventas_venta_changelist' %}">Cancelar</a>
+  </form>
+{% endblock %}

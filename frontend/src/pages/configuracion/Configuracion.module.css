@@ -1,0 +1,135 @@
+.contenedor {
+  display: grid;
+  gap: 1rem;
+}
+
+.titulo {
+  margin: 0 0 0.35rem;
+  font-size: 1.25rem;
+}
+
+.descripcion {
+  margin: 0;
+  color: var(--color-texto-suave);
+  font-size: 0.9rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.panel {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.75rem;
+  background: var(--color-superficie);
+}
+
+.panel h3 {
+  margin: 0;
+}
+
+.formulario {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.campo {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.entrada {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  background: #fbfcfd;
+  color: inherit;
+}
+
+.botonPrimario,
+.botonSecundario {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  background: var(--color-superficie);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.botonPrimario {
+  border-color: var(--color-primario);
+  background: var(--color-primario);
+  color: #fff;
+}
+
+.botonPrimario:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.error,
+.exito {
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.error {
+  border: 1px solid #f2b8b5;
+  background: #fdf2f2;
+  color: #8a1c17;
+}
+
+.error p {
+  margin: 0.15rem 0;
+}
+
+.exito {
+  border: 1px solid #b7dec4;
+  background: #edf8f1;
+  color: #166534;
+}
+
+.tablaContenedor {
+  overflow-x: auto;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.75rem;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.tabla th,
+.tabla td {
+  padding: 0.65rem;
+  border-bottom: 1px solid var(--color-borde);
+  text-align: left;
+}
+
+.tabla th {
+  background: #f8fafc;
+  color: var(--color-texto-suave);
+}
+
+.vacio {
+  color: var(--color-texto-suave);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

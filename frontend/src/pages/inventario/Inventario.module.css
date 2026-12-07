@@ -1,0 +1,39 @@
+.pagina {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.encabezado {
+  margin: 0;
+}
+
+.titulo {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.descripcion {
+  margin: 0.5rem 0 0;
+  color: var(--color-texto-suave);
+}
+
+.pestanas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.pestana {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 2px solid transparent;
+  color: var(--color-texto-suave);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pestanaActiva {
+  border-bottom-color: var(--color-primario);
+  color: var(--color-primario);
+}

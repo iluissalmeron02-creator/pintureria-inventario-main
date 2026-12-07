@@ -1,0 +1,27 @@
+.pagina {
+  display: grid;
+  min-height: 100vh;
+  align-content: center;
+  justify-items: center;
+  gap: 8px;
+  padding: 24px;
+  text-align: center;
+}
+
+.codigo {
+  margin: 0;
+  color: var(--color-primario);
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.titulo {
+  margin: 0;
+  font-size: 26px;
+}
+
+.detalle {
+  margin: 0 0 8px;
+  color: var(--color-texto-suave);
+}

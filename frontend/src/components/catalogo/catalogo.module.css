@@ -1,0 +1,353 @@
+.cabecera {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.titulo {
+  margin: 0 0 0.35rem;
+  font-size: 1.25rem;
+}
+
+.descripcion {
+  margin: 0;
+  color: var(--color-texto-suave);
+  font-size: 0.9rem;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.campoFiltro {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 12rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.entrada {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  background: #fbfcfd;
+  color: inherit;
+}
+
+.entrada:focus {
+  border-color: var(--color-primario);
+  outline: 2px solid rgb(180 35 24 / 15%);
+  outline-offset: 0;
+}
+
+.botonPrimario,
+.botonSecundario,
+.boton,
+.botonQuitar,
+.botonCargarMas,
+.botonCerrar {
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.botonPrimario {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--color-primario);
+  background: var(--color-primario);
+  color: #fff;
+}
+
+.botonPrimario:disabled,
+.botonSecundario:disabled,
+.boton:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.botonSecundario {
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--color-borde);
+  background: var(--color-superficie);
+  color: var(--color-texto);
+}
+
+.botonSecundario:hover:not(:disabled) {
+  border-color: var(--color-primario);
+  color: var(--color-primario);
+}
+
+.boton {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--color-borde);
+  background: var(--color-superficie);
+  color: inherit;
+}
+
+.boton:hover:not(:disabled) {
+  border-color: var(--color-primario);
+}
+
+.tablaContenedor {
+  overflow-x: auto;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.75rem;
+  background: var(--color-superficie);
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.tabla th,
+.tabla td {
+  padding: 0.7rem 0.8rem;
+  border-bottom: 1px solid var(--color-borde);
+  text-align: left;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.tabla th {
+  background: #f8fafc;
+  color: var(--color-texto-suave);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.tabla tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tabla tbody tr:hover {
+  background: #fbfcfd;
+}
+
+.vacio {
+  padding: 1.5rem !important;
+  color: var(--color-texto-suave);
+  text-align: center !important;
+}
+
+.badgeActivo,
+.badgeInactivo {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.badgeActivo {
+  background: #e7f6ec;
+  color: #166534;
+}
+
+.badgeInactivo {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.paginacion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  color: var(--color-texto-suave);
+  font-size: 0.85rem;
+}
+
+.paginacionControles {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.paginacionEstado {
+  min-width: 7.5rem;
+  text-align: center;
+}
+
+.errorListado,
+.errorFormulario {
+  margin-bottom: 1rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #f2b8b5;
+  border-radius: 0.5rem;
+  background: #fdf2f2;
+  color: #8a1c17;
+  font-size: 0.9rem;
+}
+
+.errorListado p,
+.errorFormulario p {
+  margin: 0.15rem 0;
+}
+
+.modalFondo {
+  position: fixed;
+  z-index: 50;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgb(15 23 42 / 45%);
+}
+
+.modal {
+  width: min(100%, 40rem);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 1.25rem;
+  border-radius: 0.9rem;
+  background: var(--color-superficie);
+  box-shadow: 0 24px 60px rgb(15 23 42 / 25%);
+}
+
+.modalCabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.modalTitulo {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.botonCerrar {
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--color-borde);
+  background: var(--color-superficie);
+  color: var(--color-texto-suave);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.formulario {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.campo {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.etiquetaCampo {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ayudaCampo {
+  margin: 0;
+  color: var(--color-texto-suave);
+  font-size: 0.78rem;
+}
+
+.accionesFormulario {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--color-borde);
+}
+
+.selector {
+  position: relative;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.selectorControl {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.botonQuitar {
+  padding: 0 0.6rem;
+  border: 1px solid var(--color-borde);
+  background: var(--color-superficie);
+  color: var(--color-texto-suave);
+  font-size: 0.8rem;
+}
+
+.selectorLista {
+  position: absolute;
+  z-index: 20;
+  top: 100%;
+  right: 0;
+  left: 0;
+  max-height: 15rem;
+  overflow-y: auto;
+  margin-top: 0.25rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  background: var(--color-superficie);
+  box-shadow: 0 12px 28px rgb(15 23 42 / 16%);
+}
+
+.opcion {
+  display: block;
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: none;
+  border-bottom: 1px solid #eef2f6;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+.opcion:hover,
+.opcionActiva {
+  background: #fdf0ef;
+  color: var(--color-primario-oscuro);
+}
+
+.selectorMensaje,
+.selectorError {
+  margin: 0;
+  padding: 0.55rem 0.7rem;
+  font-size: 0.85rem;
+}
+
+.selectorMensaje {
+  color: var(--color-texto-suave);
+}
+
+.selectorError {
+  color: #8a1c17;
+}
+
+.botonCargarMas {
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  border: none;
+  border-top: 1px solid var(--color-borde);
+  background: #f8fafc;
+  color: var(--color-primario);
+  font-size: 0.85rem;
+}
