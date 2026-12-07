@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirigiendo...</title>
+  </head>
+  <body>
+    <script>
+      const ruta = location.pathname
+        .replace('/pintureria-inventario-main', '')
+        .replace(/^\/+/, '')
+      location.replace(`/pintureria-inventario-main/#/${ruta}${location.search}`)
+    </script>
+  </body>
+</html>
